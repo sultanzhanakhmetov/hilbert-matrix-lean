@@ -1,0 +1,2801 @@
+name = "ProofsVerified18"
+version = "2.0.0"
+defaultTargets = ["Verified18"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+
+[[lean_lib]]
+name = "Article18"
+
+[[lean_lib]]
+name = "CenteredGreenErrorOperator"
+
+[[lean_lib]]
+name = "CenteredGreenErrorRow"
+
+[[lean_lib]]
+name = "CenteredGreenKernel"
+
+[[lean_lib]]
+name = "CenteredGreenRowBound"
+
+[[lean_lib]]
+name = "CenteredGreenSquareOperator"
+
+[[lean_lib]]
+name = "CenteredGreenSquareWeight"
+
+[[lean_lib]]
+name = "CenteredGreenTail"
+
+[[lean_lib]]
+name = "CenteredGreenWeighted"
+
+[[lean_lib]]
+name = "CenteredGreenWeightedColumn"
+
+[[lean_lib]]
+name = "CenteredGreenWeightedRow"
+
+[[lean_lib]]
+name = "CentralBinomialSeries"
+
+[[lean_lib]]
+name = "ChebyshevCommutator"
+
+[[lean_lib]]
+name = "ChebyshevDifference"
+
+[[lean_lib]]
+name = "ChebyshevLipschitz"
+
+[[lean_lib]]
+name = "ChebyshevScalar"
+
+[[lean_lib]]
+name = "ChebyshevSummability"
+
+[[lean_lib]]
+name = "CircleDiagonal"
+
+[[lean_lib]]
+name = "CircleDiagonalSigned"
+
+[[lean_lib]]
+name = "CoerciveCompression"
+
+[[lean_lib]]
+name = "ComplexSeriesUniqueness"
+
+[[lean_lib]]
+name = "CothSeries"
+
+[[lean_lib]]
+name = "DividedFrequencyJet"
+
+[[lean_lib]]
+name = "DoubleSeriesComplex"
+
+[[lean_lib]]
+name = "DoubleSeriesShift"
+
+[[lean_lib]]
+name = "DualHahnBeta"
+
+[[lean_lib]]
+name = "DualHahnBetaRatio"
+
+[[lean_lib]]
+name = "DualHahnBounds"
+
+[[lean_lib]]
+name = "DualHahnCompleteness"
+
+[[lean_lib]]
+name = "DualHahnCompletenessCore"
+
+[[lean_lib]]
+name = "DualHahnCore"
+
+[[lean_lib]]
+name = "DualHahnFinite"
+
+[[lean_lib]]
+name = "DualHahnGamma"
+
+[[lean_lib]]
+name = "DualHahnGram"
+
+[[lean_lib]]
+name = "DualHahnHilbertBasis"
+
+[[lean_lib]]
+name = "DualHahnMass"
+
+[[lean_lib]]
+name = "DualHahnOrthogonality"
+
+[[lean_lib]]
+name = "DualHahnTail"
+
+[[lean_lib]]
+name = "ExponentialMomentUniqueness"
+
+[[lean_lib]]
+name = "FiniteCompressionInverse"
+
+[[lean_lib]]
+name = "FiniteCompressionPositive"
+
+[[lean_lib]]
+name = "FiniteCompressionUnit"
+
+[[lean_lib]]
+name = "FiniteCrossDerivative"
+
+[[lean_lib]]
+name = "FiniteExpDerivative"
+
+[[lean_lib]]
+name = "FiniteJacobi"
+
+[[lean_lib]]
+name = "FiniteLogDet"
+
+[[lean_lib]]
+name = "FiniteNuclearCrossTrace"
+
+[[lean_lib]]
+name = "FourierC2Integrable"
+
+[[lean_lib]]
+name = "FourierC3"
+
+[[lean_lib]]
+name = "FourierC3Bound"
+
+[[lean_lib]]
+name = "FourierC5"
+
+[[lean_lib]]
+name = "FourierC5Bound"
+
+[[lean_lib]]
+name = "FourierIdentity"
+
+[[lean_lib]]
+name = "FourierPair"
+
+[[lean_lib]]
+name = "FourierPositiveFactor"
+
+[[lean_lib]]
+name = "FourierShiftFunctional"
+
+[[lean_lib]]
+name = "FourierShiftLinearity"
+
+[[lean_lib]]
+name = "FourierShiftSeries"
+
+[[lean_lib]]
+name = "FullStrip"
+
+[[lean_lib]]
+name = "GammaFourier"
+
+[[lean_lib]]
+name = "GammaInversion"
+
+[[lean_lib]]
+name = "GeometricSine"
+
+[[lean_lib]]
+name = "GramBasisChange"
+
+[[lean_lib]]
+name = "GreenChebTrace"
+
+[[lean_lib]]
+name = "GreenChebyshev"
+
+[[lean_lib]]
+name = "GreenDiagonalBound"
+
+[[lean_lib]]
+name = "GreenFiniteTrace"
+
+[[lean_lib]]
+name = "GreenKernel"
+
+[[lean_lib]]
+name = "GreenLogCoefficient"
+
+[[lean_lib]]
+name = "GreenLogDet"
+
+[[lean_lib]]
+name = "GreenLogFunctional"
+
+[[lean_lib]]
+name = "GreenLogTraceShift"
+
+[[lean_lib]]
+name = "GreenPolynomialTrace"
+
+[[lean_lib]]
+name = "GreenSmoothFunctional"
+
+[[lean_lib]]
+name = "GreenSmoothLinearity"
+
+[[lean_lib]]
+name = "GreenSmoothSymbol"
+
+[[lean_lib]]
+name = "GreenSmoothTrace"
+
+[[lean_lib]]
+name = "GreenSmoothTraceReduction"
+
+[[lean_lib]]
+name = "GreenSpectralCoercive"
+
+[[lean_lib]]
+name = "GreenSpectralExp"
+
+[[lean_lib]]
+name = "GreenTraceLemma"
+
+[[lean_lib]]
+name = "GreenTraceShift"
+
+[[lean_lib]]
+name = "GreenTruncation"
+
+[[lean_lib]]
+name = "Hilbert18ActualExceptions"
+
+[[lean_lib]]
+name = "Hilbert18AllBetaBelow"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeContinuous"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeElementary"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeIntegralBounds"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeLogQuad"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeMomentQuad"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeQuadraticKernel"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeRegKernel"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeScalarQuad"
+
+[[lean_lib]]
+name = "Hilbert18AmplitudeUniform"
+
+[[lean_lib]]
+name = "Hilbert18ArticleBarnes"
+
+[[lean_lib]]
+name = "Hilbert18AwayJets"
+
+[[lean_lib]]
+name = "Hilbert18BarnesActualC"
+
+[[lean_lib]]
+name = "Hilbert18BarnesAlgebra"
+
+[[lean_lib]]
+name = "Hilbert18BarnesBelow"
+
+[[lean_lib]]
+name = "Hilbert18BarnesBounds"
+
+[[lean_lib]]
+name = "Hilbert18BarnesBridge"
+
+[[lean_lib]]
+name = "Hilbert18BarnesComplexCoeff"
+
+[[lean_lib]]
+name = "Hilbert18BarnesComplexRealEq"
+
+[[lean_lib]]
+name = "Hilbert18BarnesConjugation"
+
+[[lean_lib]]
+name = "Hilbert18BarnesContinuation"
+
+[[lean_lib]]
+name = "Hilbert18BarnesCriticalMatch"
+
+[[lean_lib]]
+name = "Hilbert18BarnesDerivative"
+
+[[lean_lib]]
+name = "Hilbert18BarnesEndpoint"
+
+[[lean_lib]]
+name = "Hilbert18BarnesGDefinition"
+
+[[lean_lib]]
+name = "Hilbert18BarnesImaginary"
+
+[[lean_lib]]
+name = "Hilbert18BarnesKernel"
+
+[[lean_lib]]
+name = "Hilbert18BarnesLaurent"
+
+[[lean_lib]]
+name = "Hilbert18BarnesLogProduct"
+
+[[lean_lib]]
+name = "Hilbert18BarnesMellin"
+
+[[lean_lib]]
+name = "Hilbert18BarnesReal"
+
+[[lean_lib]]
+name = "Hilbert18BarnesRegular"
+
+[[lean_lib]]
+name = "Hilbert18BarnesStrip"
+
+[[lean_lib]]
+name = "Hilbert18BarnesTail"
+
+[[lean_lib]]
+name = "Hilbert18BarnesTaylor"
+
+[[lean_lib]]
+name = "Hilbert18BarnesTerms"
+
+[[lean_lib]]
+name = "Hilbert18BarnesWeierstrass"
+
+[[lean_lib]]
+name = "Hilbert18BarnesZeta"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexAnalytic"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexCoefficient"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexF"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexKernel"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexLinear"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexMatch"
+
+[[lean_lib]]
+name = "Hilbert18BelowComplexNear"
+
+[[lean_lib]]
+name = "Hilbert18ComplexDecay"
+
+[[lean_lib]]
+name = "Hilbert18ComplexJoint"
+
+[[lean_lib]]
+name = "Hilbert18ConstantContinuous"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationAnalyticStrip"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationFStrip"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationFTailStrip"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationLinearStrip"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationNearStrip"
+
+[[lean_lib]]
+name = "Hilbert18ContinuationTailStrip"
+
+[[lean_lib]]
+name = "Hilbert18CosineRootControl"
+
+[[lean_lib]]
+name = "Hilbert18CosineUniform"
+
+[[lean_lib]]
+name = "Hilbert18CriticalData"
+
+[[lean_lib]]
+name = "Hilbert18DetProduct"
+
+[[lean_lib]]
+name = "Hilbert18DeterminantUniform"
+
+[[lean_lib]]
+name = "Hilbert18DiagonalLower"
+
+[[lean_lib]]
+name = "Hilbert18DiagonalNormExact"
+
+[[lean_lib]]
+name = "Hilbert18DiagonalRank"
+
+[[lean_lib]]
+name = "Hilbert18DividedSymbol"
+
+[[lean_lib]]
+name = "Hilbert18EigenBounds"
+
+[[lean_lib]]
+name = "Hilbert18EigenExpansion"
+
+[[lean_lib]]
+name = "Hilbert18EigenExpansionAlgebra"
+
+[[lean_lib]]
+name = "Hilbert18EigenLipschitz"
+
+[[lean_lib]]
+name = "Hilbert18EigenQuantization"
+
+[[lean_lib]]
+name = "Hilbert18EntryUniform"
+
+[[lean_lib]]
+name = "Hilbert18ExceptionAsymptotic"
+
+[[lean_lib]]
+name = "Hilbert18ExceptionCount"
+
+[[lean_lib]]
+name = "Hilbert18ExceptionSeparation"
+
+[[lean_lib]]
+name = "Hilbert18ExplicitPhase"
+
+[[lean_lib]]
+name = "Hilbert18FinRankBounds"
+
+[[lean_lib]]
+name = "Hilbert18FirstProxy"
+
+[[lean_lib]]
+name = "Hilbert18FixedRootLimit"
+
+[[lean_lib]]
+name = "Hilbert18FixedRootResidual"
+
+[[lean_lib]]
+name = "Hilbert18FrequencyZeros"
+
+[[lean_lib]]
+name = "Hilbert18FullUniform"
+
+[[lean_lib]]
+name = "Hilbert18GammaBranch"
+
+[[lean_lib]]
+name = "Hilbert18GammaPhase"
+
+[[lean_lib]]
+name = "Hilbert18GridCount"
+
+[[lean_lib]]
+name = "Hilbert18GridIndex"
+
+[[lean_lib]]
+name = "Hilbert18GridSimplicity"
+
+[[lean_lib]]
+name = "Hilbert18HYJets"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzComplexAnalytic"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzComplexIntegrals"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzComplexKernel"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzComplexNear"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzComplexReal"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzExtended"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzSecondIdentity"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzSecondKernel"
+
+[[lean_lib]]
+name = "Hilbert18HurwitzSecondMellin"
+
+[[lean_lib]]
+name = "Hilbert18IndexOrder"
+
+[[lean_lib]]
+name = "Hilbert18InverseFreq"
+
+[[lean_lib]]
+name = "Hilbert18InverseResidual"
+
+[[lean_lib]]
+name = "Hilbert18JetAdd"
+
+[[lean_lib]]
+name = "Hilbert18JetAlgebra"
+
+[[lean_lib]]
+name = "Hilbert18JetCompose"
+
+[[lean_lib]]
+name = "Hilbert18JetTransfer"
+
+[[lean_lib]]
+name = "Hilbert18LaplacePhase"
+
+[[lean_lib]]
+name = "Hilbert18LeadingBound"
+
+[[lean_lib]]
+name = "Hilbert18LeadingIntegral"
+
+[[lean_lib]]
+name = "Hilbert18LocalCount"
+
+[[lean_lib]]
+name = "Hilbert18LogConstantQuad"
+
+[[lean_lib]]
+name = "Hilbert18MainPairing"
+
+[[lean_lib]]
+name = "Hilbert18MainWaveJets"
+
+[[lean_lib]]
+name = "Hilbert18MinusAbelAsymptotic"
+
+[[lean_lib]]
+name = "Hilbert18MinusAbelConstant"
+
+[[lean_lib]]
+name = "Hilbert18MinusAbelIntegral"
+
+[[lean_lib]]
+name = "Hilbert18MinusAbelLimit"
+
+[[lean_lib]]
+name = "Hilbert18MinusAbelNormalized"
+
+[[lean_lib]]
+name = "Hilbert18MinusCentered"
+
+[[lean_lib]]
+name = "Hilbert18MinusCoefficientDecay"
+
+[[lean_lib]]
+name = "Hilbert18MinusConjugation"
+
+[[lean_lib]]
+name = "Hilbert18MinusConvolution"
+
+[[lean_lib]]
+name = "Hilbert18MinusDominated"
+
+[[lean_lib]]
+name = "Hilbert18MinusExpFactor"
+
+[[lean_lib]]
+name = "Hilbert18MinusFourierDerivative"
+
+[[lean_lib]]
+name = "Hilbert18MinusFourierIdentity"
+
+[[lean_lib]]
+name = "Hilbert18MinusFourierPair"
+
+[[lean_lib]]
+name = "Hilbert18MinusIntegrable"
+
+[[lean_lib]]
+name = "Hilbert18MinusKernel"
+
+[[lean_lib]]
+name = "Hilbert18MinusKernelDecay"
+
+[[lean_lib]]
+name = "Hilbert18MinusKernelSign"
+
+[[lean_lib]]
+name = "Hilbert18MinusLinearTrace"
+
+[[lean_lib]]
+name = "Hilbert18MinusLogLimit"
+
+[[lean_lib]]
+name = "Hilbert18MinusLp"
+
+[[lean_lib]]
+name = "Hilbert18MinusMain"
+
+[[lean_lib]]
+name = "Hilbert18MinusNonlinear"
+
+[[lean_lib]]
+name = "Hilbert18MinusOffDiagonalExact"
+
+[[lean_lib]]
+name = "Hilbert18MinusOffDiagonalMoment"
+
+[[lean_lib]]
+name = "Hilbert18MinusOneSided"
+
+[[lean_lib]]
+name = "Hilbert18MinusOneSidedAlgebra"
+
+[[lean_lib]]
+name = "Hilbert18MinusReferenceMoments"
+
+[[lean_lib]]
+name = "Hilbert18MinusReferenceTrace"
+
+[[lean_lib]]
+name = "Hilbert18MinusSine"
+
+[[lean_lib]]
+name = "Hilbert18MovingWaveBound"
+
+[[lean_lib]]
+name = "Hilbert18NearJets"
+
+[[lean_lib]]
+name = "Hilbert18NumericalRank"
+
+[[lean_lib]]
+name = "Hilbert18OrdinaryPhase"
+
+[[lean_lib]]
+name = "Hilbert18PhaseCubic"
+
+[[lean_lib]]
+name = "Hilbert18PhaseEta"
+
+[[lean_lib]]
+name = "Hilbert18PhaseGammaRatio"
+
+[[lean_lib]]
+name = "Hilbert18PhaseGrid"
+
+[[lean_lib]]
+name = "Hilbert18PhaseGridNat"
+
+[[lean_lib]]
+name = "Hilbert18PhaseKernel"
+
+[[lean_lib]]
+name = "Hilbert18PhaseLabels"
+
+[[lean_lib]]
+name = "Hilbert18PhaseLogTwo"
+
+[[lean_lib]]
+name = "Hilbert18PhaseQuintic"
+
+[[lean_lib]]
+name = "Hilbert18PhaseRoots"
+
+[[lean_lib]]
+name = "Hilbert18PhaseScale"
+
+[[lean_lib]]
+name = "Hilbert18PhaseSlope"
+
+[[lean_lib]]
+name = "Hilbert18PhaseTaylor"
+
+[[lean_lib]]
+name = "Hilbert18PolygammaBounds"
+
+[[lean_lib]]
+name = "Hilbert18PolygammaComplex"
+
+[[lean_lib]]
+name = "Hilbert18PolygammaDerivative"
+
+[[lean_lib]]
+name = "Hilbert18PolygammaSeries"
+
+[[lean_lib]]
+name = "Hilbert18PolygammaZeta"
+
+[[lean_lib]]
+name = "Hilbert18PositiveGram"
+
+[[lean_lib]]
+name = "Hilbert18ProbeControl"
+
+[[lean_lib]]
+name = "Hilbert18ProbeUpper"
+
+[[lean_lib]]
+name = "Hilbert18Quantization"
+
+[[lean_lib]]
+name = "Hilbert18RankBracket"
+
+[[lean_lib]]
+name = "Hilbert18RankFrequency"
+
+[[lean_lib]]
+name = "Hilbert18RankGrowth"
+
+[[lean_lib]]
+name = "Hilbert18RankLipschitz"
+
+[[lean_lib]]
+name = "Hilbert18RankOptimal"
+
+[[lean_lib]]
+name = "Hilbert18RankPhaseApprox"
+
+[[lean_lib]]
+name = "Hilbert18RankRounding"
+
+[[lean_lib]]
+name = "Hilbert18RelativeRankFinal"
+
+[[lean_lib]]
+name = "Hilbert18RelativeThreshold"
+
+[[lean_lib]]
+name = "Hilbert18RootCountProduct"
+
+[[lean_lib]]
+name = "Hilbert18RootExistence"
+
+[[lean_lib]]
+name = "Hilbert18RootProductBound"
+
+[[lean_lib]]
+name = "Hilbert18RootUniqueness"
+
+[[lean_lib]]
+name = "Hilbert18SechTaylor"
+
+[[lean_lib]]
+name = "Hilbert18SelectedRatio"
+
+[[lean_lib]]
+name = "Hilbert18SinhMidpoint"
+
+[[lean_lib]]
+name = "Hilbert18SinhProduct"
+
+[[lean_lib]]
+name = "Hilbert18SortedSpectrum"
+
+[[lean_lib]]
+name = "Hilbert18SpectralBounds"
+
+[[lean_lib]]
+name = "Hilbert18Statement"
+
+[[lean_lib]]
+name = "Hilbert18StripJets"
+
+[[lean_lib]]
+name = "Hilbert18SymbolJets"
+
+[[lean_lib]]
+name = "Hilbert18ThinRoots"
+
+[[lean_lib]]
+name = "Hilbert18ThresholdLipschitz"
+
+[[lean_lib]]
+name = "Hilbert18TransitionEffective"
+
+[[lean_lib]]
+name = "Hilbert18TransitionFirstOrder"
+
+[[lean_lib]]
+name = "Hilbert18TransitionMain"
+
+[[lean_lib]]
+name = "Hilbert18TransitionRatio"
+
+[[lean_lib]]
+name = "Hilbert18TransitionTaylor"
+
+[[lean_lib]]
+name = "Hilbert18TransitionUnscaled"
+
+[[lean_lib]]
+name = "Hilbert18UniformCoeff"
+
+[[lean_lib]]
+name = "Hilbert18UniformCoercivity"
+
+[[lean_lib]]
+name = "Hilbert18UniformContour"
+
+[[lean_lib]]
+name = "Hilbert18UniformDeterminant"
+
+[[lean_lib]]
+name = "Hilbert18UniformEvalBound"
+
+[[lean_lib]]
+name = "Hilbert18UniformEvalError"
+
+[[lean_lib]]
+name = "Hilbert18UniformEvaluation"
+
+[[lean_lib]]
+name = "Hilbert18UniformEvaluationStrong"
+
+[[lean_lib]]
+name = "Hilbert18UniformExpInverse"
+
+[[lean_lib]]
+name = "Hilbert18UniformFlat"
+
+[[lean_lib]]
+name = "Hilbert18UniformFlatRate"
+
+[[lean_lib]]
+name = "Hilbert18UniformForwardInverse"
+
+[[lean_lib]]
+name = "Hilbert18UniformKernel"
+
+[[lean_lib]]
+name = "Hilbert18UniformLemma51"
+
+[[lean_lib]]
+name = "Hilbert18UniformOmitRate"
+
+[[lean_lib]]
+name = "Hilbert18UniformOmitted1"
+
+[[lean_lib]]
+name = "Hilbert18UniformOmitted5"
+
+[[lean_lib]]
+name = "Hilbert18UniformOmittedFourier"
+
+[[lean_lib]]
+name = "Hilbert18UniformOmittedTail"
+
+[[lean_lib]]
+name = "Hilbert18UniformPivotColumn"
+
+[[lean_lib]]
+name = "Hilbert18UniformPivotDiagonal"
+
+[[lean_lib]]
+name = "Hilbert18UniformPivotPairing"
+
+[[lean_lib]]
+name = "Hilbert18UniformPivotRatio"
+
+[[lean_lib]]
+name = "Hilbert18UniformPivotSecond"
+
+[[lean_lib]]
+name = "Hilbert18UniformPositiveRate"
+
+[[lean_lib]]
+name = "Hilbert18UniformReflectedFourier"
+
+[[lean_lib]]
+name = "Hilbert18UniformRegularity"
+
+[[lean_lib]]
+name = "Hilbert18UniformResidual"
+
+[[lean_lib]]
+name = "Hilbert18UniformRetained"
+
+[[lean_lib]]
+name = "Hilbert18UniformShiftTaylor"
+
+[[lean_lib]]
+name = "Hilbert18UniformSpectralInput"
+
+[[lean_lib]]
+name = "Hilbert18UniformSquareInverse"
+
+[[lean_lib]]
+name = "Hilbert18UniformSquareTail"
+
+[[lean_lib]]
+name = "Hilbert18UniformSymbol"
+
+[[lean_lib]]
+name = "Hilbert18UniformTail1"
+
+[[lean_lib]]
+name = "Hilbert18UniformTelescope"
+
+[[lean_lib]]
+name = "Hilbert18UniformTermIntegral"
+
+[[lean_lib]]
+name = "Hilbert18UniformWave"
+
+[[lean_lib]]
+name = "Hilbert18UniformWaveAll"
+
+[[lean_lib]]
+name = "Hilbert18UniformWaveError"
+
+[[lean_lib]]
+name = "Hilbert18UnitaryInvariant"
+
+[[lean_lib]]
+name = "Hilbert18WaveScale"
+
+[[lean_lib]]
+name = "Hilbert18XiGrowth"
+
+[[lean_lib]]
+name = "Hilbert18XiIncrement"
+
+[[lean_lib]]
+name = "HilbertAbelPhaseUniqueness"
+
+[[lean_lib]]
+name = "HilbertAbelianResidual"
+
+[[lean_lib]]
+name = "HilbertActualInverseWeight"
+
+[[lean_lib]]
+name = "HilbertActualQuadrature"
+
+[[lean_lib]]
+name = "HilbertActualTailOperator"
+
+[[lean_lib]]
+name = "HilbertActualTailPivot"
+
+[[lean_lib]]
+name = "HilbertActualWaveError"
+
+[[lean_lib]]
+name = "HilbertAlgebraicNonzero"
+
+[[lean_lib]]
+name = "HilbertAmplitudeCommon"
+
+[[lean_lib]]
+name = "HilbertAmplitudeDerivatives"
+
+[[lean_lib]]
+name = "HilbertAmplitudeEquality"
+
+[[lean_lib]]
+name = "HilbertAmplitudeMoments"
+
+[[lean_lib]]
+name = "HilbertAmplitudePhase"
+
+[[lean_lib]]
+name = "HilbertAmplitudeScalar"
+
+[[lean_lib]]
+name = "HilbertAmplitudeSimplify"
+
+[[lean_lib]]
+name = "HilbertAnalytic"
+
+[[lean_lib]]
+name = "HilbertAnalyticAmplitude"
+
+[[lean_lib]]
+name = "HilbertAnchorLog"
+
+[[lean_lib]]
+name = "HilbertArticleAudit"
+
+[[lean_lib]]
+name = "HilbertBasisExpansion"
+
+[[lean_lib]]
+name = "HilbertBasisResidual"
+
+[[lean_lib]]
+name = "HilbertBelowAbelAsymptotic"
+
+[[lean_lib]]
+name = "HilbertBelowAbelConstant"
+
+[[lean_lib]]
+name = "HilbertBelowAbelIntegral"
+
+[[lean_lib]]
+name = "HilbertBelowAbelLimit"
+
+[[lean_lib]]
+name = "HilbertBelowAbelNormalized"
+
+[[lean_lib]]
+name = "HilbertBelowCentered"
+
+[[lean_lib]]
+name = "HilbertBelowCoefficient"
+
+[[lean_lib]]
+name = "HilbertBelowCoefficientDecay"
+
+[[lean_lib]]
+name = "HilbertBelowConjugation"
+
+[[lean_lib]]
+name = "HilbertBelowConstantSplit"
+
+[[lean_lib]]
+name = "HilbertBelowConvolution"
+
+[[lean_lib]]
+name = "HilbertBelowCounterterm"
+
+[[lean_lib]]
+name = "HilbertBelowDominated"
+
+[[lean_lib]]
+name = "HilbertBelowExpFactor"
+
+[[lean_lib]]
+name = "HilbertBelowFourierDerivative"
+
+[[lean_lib]]
+name = "HilbertBelowFourierIdentity"
+
+[[lean_lib]]
+name = "HilbertBelowFourierPair"
+
+[[lean_lib]]
+name = "HilbertBelowGammaDominated"
+
+[[lean_lib]]
+name = "HilbertBelowGammaIntegralIdentity"
+
+[[lean_lib]]
+name = "HilbertBelowGammaSeries"
+
+[[lean_lib]]
+name = "HilbertBelowGram"
+
+[[lean_lib]]
+name = "HilbertBelowIntegrable"
+
+[[lean_lib]]
+name = "HilbertBelowKernel"
+
+[[lean_lib]]
+name = "HilbertBelowKernelDecay"
+
+[[lean_lib]]
+name = "HilbertBelowKernelRegular"
+
+[[lean_lib]]
+name = "HilbertBelowKernelSign"
+
+[[lean_lib]]
+name = "HilbertBelowKernelSplit"
+
+[[lean_lib]]
+name = "HilbertBelowLinearTrace"
+
+[[lean_lib]]
+name = "HilbertBelowLinearU"
+
+[[lean_lib]]
+name = "HilbertBelowLogGammaKernel"
+
+[[lean_lib]]
+name = "HilbertBelowLogLimit"
+
+[[lean_lib]]
+name = "HilbertBelowLp"
+
+[[lean_lib]]
+name = "HilbertBelowMain"
+
+[[lean_lib]]
+name = "HilbertBelowNonlinear"
+
+[[lean_lib]]
+name = "HilbertBelowOffDiagonalExact"
+
+[[lean_lib]]
+name = "HilbertBelowOffDiagonalMoment"
+
+[[lean_lib]]
+name = "HilbertBelowOneSided"
+
+[[lean_lib]]
+name = "HilbertBelowOneSidedAlgebra"
+
+[[lean_lib]]
+name = "HilbertBelowReferenceMoments"
+
+[[lean_lib]]
+name = "HilbertBelowReferenceTrace"
+
+[[lean_lib]]
+name = "HilbertBelowScalarIntegrals"
+
+[[lean_lib]]
+name = "HilbertBelowSplitIntegrability"
+
+[[lean_lib]]
+name = "HilbertBelowSymbol"
+
+[[lean_lib]]
+name = "HilbertBelowSymbolDerivative"
+
+[[lean_lib]]
+name = "HilbertBelowTheorem6"
+
+[[lean_lib]]
+name = "HilbertBelowZero"
+
+[[lean_lib]]
+name = "HilbertBetaModelExact"
+
+[[lean_lib]]
+name = "HilbertBetaModelLimit"
+
+[[lean_lib]]
+name = "HilbertBetaModelSubstitution"
+
+[[lean_lib]]
+name = "HilbertBetaMoments"
+
+[[lean_lib]]
+name = "HilbertBinomialPower"
+
+[[lean_lib]]
+name = "HilbertBoundedDiagonal"
+
+[[lean_lib]]
+name = "HilbertBoundedPairing"
+
+[[lean_lib]]
+name = "HilbertCenteredBinomial"
+
+[[lean_lib]]
+name = "HilbertChebOperatorBound"
+
+[[lean_lib]]
+name = "HilbertChebSecondNorm"
+
+[[lean_lib]]
+name = "HilbertChebSecondRecurrence"
+
+[[lean_lib]]
+name = "HilbertChebSecondSeries"
+
+[[lean_lib]]
+name = "HilbertChebSeriesCommutator"
+
+[[lean_lib]]
+name = "HilbertClippedExpInverse"
+
+[[lean_lib]]
+name = "HilbertClosedConstantC0"
+
+[[lean_lib]]
+name = "HilbertClosedConstantFinal"
+
+[[lean_lib]]
+name = "HilbertClosedConstantIntegral"
+
+[[lean_lib]]
+name = "HilbertClosedConstantMellinAnalytic"
+
+[[lean_lib]]
+name = "HilbertClosedConstantMellinBounds"
+
+[[lean_lib]]
+name = "HilbertClosedConstantMellinTerms"
+
+[[lean_lib]]
+name = "HilbertClosedMellinContinuation"
+
+[[lean_lib]]
+name = "HilbertClosedMellinSimplify"
+
+[[lean_lib]]
+name = "HilbertClosedMellinZetaIdentity"
+
+[[lean_lib]]
+name = "HilbertComplexError"
+
+[[lean_lib]]
+name = "HilbertComplexHyperbolicBounds"
+
+[[lean_lib]]
+name = "HilbertComplexSolution"
+
+[[lean_lib]]
+name = "HilbertComplexWRegular"
+
+[[lean_lib]]
+name = "HilbertContinuationAbove"
+
+[[lean_lib]]
+name = "HilbertContinuationAnalytic"
+
+[[lean_lib]]
+name = "HilbertContinuationBelow"
+
+[[lean_lib]]
+name = "HilbertContinuationCoefficient"
+
+[[lean_lib]]
+name = "HilbertContinuationFBounds"
+
+[[lean_lib]]
+name = "HilbertContinuationFTail"
+
+[[lean_lib]]
+name = "HilbertContinuationFinal"
+
+[[lean_lib]]
+name = "HilbertContinuationISplit"
+
+[[lean_lib]]
+name = "HilbertContinuationIntegralDefinitions"
+
+[[lean_lib]]
+name = "HilbertContinuationKernel"
+
+[[lean_lib]]
+name = "HilbertContinuationKernelBounds"
+
+[[lean_lib]]
+name = "HilbertContinuationLinearBounds"
+
+[[lean_lib]]
+name = "HilbertContinuationLog"
+
+[[lean_lib]]
+name = "HilbertContinuationPole"
+
+[[lean_lib]]
+name = "HilbertContinuationTail"
+
+[[lean_lib]]
+name = "HilbertConvContinuity"
+
+[[lean_lib]]
+name = "HilbertCore"
+
+[[lean_lib]]
+name = "HilbertCorrectionProduct"
+
+[[lean_lib]]
+name = "HilbertCorrectionTaylor"
+
+[[lean_lib]]
+name = "HilbertCosineTransform"
+
+[[lean_lib]]
+name = "HilbertCriticalAmplitudeDerivative"
+
+[[lean_lib]]
+name = "HilbertCriticalCoalescence"
+
+[[lean_lib]]
+name = "HilbertCriticalCoercivity"
+
+[[lean_lib]]
+name = "HilbertCriticalConjugation"
+
+[[lean_lib]]
+name = "HilbertCriticalConstants"
+
+[[lean_lib]]
+name = "HilbertCriticalConvolution"
+
+[[lean_lib]]
+name = "HilbertCriticalEntryIntegral"
+
+[[lean_lib]]
+name = "HilbertCriticalExpFactor"
+
+[[lean_lib]]
+name = "HilbertCriticalExpUniform"
+
+[[lean_lib]]
+name = "HilbertCriticalFirstMoment"
+
+[[lean_lib]]
+name = "HilbertCriticalForwardInverse"
+
+[[lean_lib]]
+name = "HilbertCriticalFourier"
+
+[[lean_lib]]
+name = "HilbertCriticalGammaDerivative"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralEvalError"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralEvalNorm"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralEvaluation"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralMain"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralSeries"
+
+[[lean_lib]]
+name = "HilbertCriticalGeneralWave"
+
+[[lean_lib]]
+name = "HilbertCriticalGramPos"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfEval"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfEvaluation"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfMain"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfSeries"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfWave"
+
+[[lean_lib]]
+name = "HilbertCriticalHalfline"
+
+[[lean_lib]]
+name = "HilbertCriticalInverseFourier"
+
+[[lean_lib]]
+name = "HilbertCriticalInverseWeight"
+
+[[lean_lib]]
+name = "HilbertCriticalKernel"
+
+[[lean_lib]]
+name = "HilbertCriticalLeadingPairing"
+
+[[lean_lib]]
+name = "HilbertCriticalLemma51"
+
+[[lean_lib]]
+name = "HilbertCriticalLinearTrace"
+
+[[lean_lib]]
+name = "HilbertCriticalLocalGeneral"
+
+[[lean_lib]]
+name = "HilbertCriticalLocalHalf"
+
+[[lean_lib]]
+name = "HilbertCriticalMidpoint"
+
+[[lean_lib]]
+name = "HilbertCriticalMomentIntegrable"
+
+[[lean_lib]]
+name = "HilbertCriticalMomentIntegral"
+
+[[lean_lib]]
+name = "HilbertCriticalMomentPairing"
+
+[[lean_lib]]
+name = "HilbertCriticalMoments"
+
+[[lean_lib]]
+name = "HilbertCriticalNonlinear"
+
+[[lean_lib]]
+name = "HilbertCriticalOmitted"
+
+[[lean_lib]]
+name = "HilbertCriticalOmitted5"
+
+[[lean_lib]]
+name = "HilbertCriticalOneSided"
+
+[[lean_lib]]
+name = "HilbertCriticalOneSidedAlgebra"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotBase"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotColumn"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotDerivative"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotPairing"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotR"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotRatio"
+
+[[lean_lib]]
+name = "HilbertCriticalPivotTaylor"
+
+[[lean_lib]]
+name = "HilbertCriticalPositiveLimit"
+
+[[lean_lib]]
+name = "HilbertCriticalPositiveRate"
+
+[[lean_lib]]
+name = "HilbertCriticalReciprocalConvolution"
+
+[[lean_lib]]
+name = "HilbertCriticalReferenceTrace"
+
+[[lean_lib]]
+name = "HilbertCriticalRegularAmplitude"
+
+[[lean_lib]]
+name = "HilbertCriticalRegularity"
+
+[[lean_lib]]
+name = "HilbertCriticalRelative"
+
+[[lean_lib]]
+name = "HilbertCriticalRepresentative"
+
+[[lean_lib]]
+name = "HilbertCriticalResidual"
+
+[[lean_lib]]
+name = "HilbertCriticalRetained"
+
+[[lean_lib]]
+name = "HilbertCriticalSpectralInput"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareCoeffs"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareEvalError"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareForwardInverse"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareInverse"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareLemma51"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareSpectralInput"
+
+[[lean_lib]]
+name = "HilbertCriticalSquareTail"
+
+[[lean_lib]]
+name = "HilbertCriticalSymbol"
+
+[[lean_lib]]
+name = "HilbertCriticalTail"
+
+[[lean_lib]]
+name = "HilbertCriticalWFlat"
+
+[[lean_lib]]
+name = "HilbertCriticalWReal"
+
+[[lean_lib]]
+name = "HilbertCriticalWeightedCoeffs"
+
+[[lean_lib]]
+name = "HilbertCriticalWienerHopf"
+
+[[lean_lib]]
+name = "HilbertCutErrorBound"
+
+[[lean_lib]]
+name = "HilbertDarbouxBoundary"
+
+[[lean_lib]]
+name = "HilbertDarbouxGeneratingLimit"
+
+[[lean_lib]]
+name = "HilbertDarbouxInterior"
+
+[[lean_lib]]
+name = "HilbertDarbouxMatching"
+
+[[lean_lib]]
+name = "HilbertDarbouxUnknownLimit"
+
+[[lean_lib]]
+name = "HilbertEulerConnection"
+
+[[lean_lib]]
+name = "HilbertEulerHypergeom"
+
+[[lean_lib]]
+name = "HilbertEvaluationBound"
+
+[[lean_lib]]
+name = "HilbertEvaluationError"
+
+[[lean_lib]]
+name = "HilbertEvenExtension"
+
+[[lean_lib]]
+name = "HilbertExactTransfer"
+
+[[lean_lib]]
+name = "HilbertExpClipMultiplication"
+
+[[lean_lib]]
+name = "HilbertExpClipRatio"
+
+[[lean_lib]]
+name = "HilbertExpInputL1"
+
+[[lean_lib]]
+name = "HilbertExpInverseUniform"
+
+[[lean_lib]]
+name = "HilbertExpSourceFourier"
+
+[[lean_lib]]
+name = "HilbertExpUnclipL2"
+
+[[lean_lib]]
+name = "HilbertExpUnclipNorm"
+
+[[lean_lib]]
+name = "HilbertExpWeightSmall"
+
+[[lean_lib]]
+name = "HilbertExplicitEvaluation"
+
+[[lean_lib]]
+name = "HilbertFiniteCharacteristic"
+
+[[lean_lib]]
+name = "HilbertFinitePivot"
+
+[[lean_lib]]
+name = "HilbertFixedWave"
+
+[[lean_lib]]
+name = "HilbertFlatTaylor"
+
+[[lean_lib]]
+name = "HilbertFlatTaylorDerivatives"
+
+[[lean_lib]]
+name = "HilbertForwardThreshold"
+
+[[lean_lib]]
+name = "HilbertForwardUniform"
+
+[[lean_lib]]
+name = "HilbertFourierFirstMoment"
+
+[[lean_lib]]
+name = "HilbertFourierIBP"
+
+[[lean_lib]]
+name = "HilbertFrequencyCutoff"
+
+[[lean_lib]]
+name = "HilbertGammaRatioPolynomial"
+
+[[lean_lib]]
+name = "HilbertGapConstantFinal"
+
+[[lean_lib]]
+name = "HilbertGapIntegrationByParts"
+
+[[lean_lib]]
+name = "HilbertGapKernel"
+
+[[lean_lib]]
+name = "HilbertGapKernelBounds"
+
+[[lean_lib]]
+name = "HilbertGapMellinAnalytic"
+
+[[lean_lib]]
+name = "HilbertGapMellinExtension"
+
+[[lean_lib]]
+name = "HilbertGapMellinIdentity"
+
+[[lean_lib]]
+name = "HilbertGapMellinTerms"
+
+[[lean_lib]]
+name = "HilbertGeneratingBasis"
+
+[[lean_lib]]
+name = "HilbertGeometricSineGeneral"
+
+[[lean_lib]]
+name = "HilbertGreenConvolutionDeriv"
+
+[[lean_lib]]
+name = "HilbertGreenDerivativeBound"
+
+[[lean_lib]]
+name = "HilbertGreenOdd"
+
+[[lean_lib]]
+name = "HilbertGreenSplitIdentity"
+
+[[lean_lib]]
+name = "HilbertGreenTailOps"
+
+[[lean_lib]]
+name = "HilbertGrowingFrequency"
+
+[[lean_lib]]
+name = "HilbertHalflineExpChange"
+
+[[lean_lib]]
+name = "HilbertHalflineExpInverse"
+
+[[lean_lib]]
+name = "HilbertHalflineFTC"
+
+[[lean_lib]]
+name = "HilbertHalflineInput"
+
+[[lean_lib]]
+name = "HilbertHalflinePair"
+
+[[lean_lib]]
+name = "HilbertHalflinePoint"
+
+[[lean_lib]]
+name = "HilbertHalflinePointwiseDecay"
+
+[[lean_lib]]
+name = "HilbertHalflineRepresentative"
+
+[[lean_lib]]
+name = "HilbertHalflineSymmetric"
+
+[[lean_lib]]
+name = "HilbertHalflineUniformDecay"
+
+[[lean_lib]]
+name = "HilbertHalflineVector"
+
+[[lean_lib]]
+name = "HilbertHurwitzAtZero"
+
+[[lean_lib]]
+name = "HilbertHurwitzDerivative"
+
+[[lean_lib]]
+name = "HilbertHurwitzDuplication"
+
+[[lean_lib]]
+name = "HilbertHurwitzKernel"
+
+[[lean_lib]]
+name = "HilbertHurwitzMellinAnalytic"
+
+[[lean_lib]]
+name = "HilbertHurwitzMellinIdentity"
+
+[[lean_lib]]
+name = "HilbertHurwitzMellinSeries"
+
+[[lean_lib]]
+name = "HilbertImproperPrimitive"
+
+[[lean_lib]]
+name = "HilbertIncompleteBeta"
+
+[[lean_lib]]
+name = "HilbertIncompleteBetaAsymptotic"
+
+[[lean_lib]]
+name = "HilbertInverseBasis"
+
+[[lean_lib]]
+name = "HilbertInverseBasisBound"
+
+[[lean_lib]]
+name = "HilbertInverseExpAction"
+
+[[lean_lib]]
+name = "HilbertInverseFourier"
+
+[[lean_lib]]
+name = "HilbertInverseQuadAssembly"
+
+[[lean_lib]]
+name = "HilbertInverseQuadratureStep"
+
+[[lean_lib]]
+name = "HilbertInverseRegularity"
+
+[[lean_lib]]
+name = "HilbertInverseRegularityUniform"
+
+[[lean_lib]]
+name = "HilbertInverseThreshold"
+
+[[lean_lib]]
+name = "HilbertInverseUniform"
+
+[[lean_lib]]
+name = "HilbertInverseWeightAlgebra"
+
+[[lean_lib]]
+name = "HilbertJacobiTail"
+
+[[lean_lib]]
+name = "HilbertJetAlgebra"
+
+[[lean_lib]]
+name = "HilbertJetLimitError"
+
+[[lean_lib]]
+name = "HilbertJetNorm"
+
+[[lean_lib]]
+name = "HilbertJetProducts"
+
+[[lean_lib]]
+name = "HilbertJetUniform"
+
+[[lean_lib]]
+name = "HilbertKWDerivativeOdd"
+
+[[lean_lib]]
+name = "HilbertKWSymmetricBounds"
+
+[[lean_lib]]
+name = "HilbertKernelCellBounds"
+
+[[lean_lib]]
+name = "HilbertKernelFourier"
+
+[[lean_lib]]
+name = "HilbertKernelMidpointDiag"
+
+[[lean_lib]]
+name = "HilbertKernelMidpointOff"
+
+[[lean_lib]]
+name = "HilbertKernelMidpointSum"
+
+[[lean_lib]]
+name = "HilbertKernelRegularity"
+
+[[lean_lib]]
+name = "HilbertLeadingCutoffError"
+
+[[lean_lib]]
+name = "HilbertLeadingSum"
+
+[[lean_lib]]
+name = "HilbertLemma51"
+
+[[lean_lib]]
+name = "HilbertLemma51Threshold"
+
+[[lean_lib]]
+name = "HilbertLemma51Uniform"
+
+[[lean_lib]]
+name = "HilbertLocalProduct"
+
+[[lean_lib]]
+name = "HilbertLocalWaveBound"
+
+[[lean_lib]]
+name = "HilbertLogCellPartition"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorCheb"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorOperator"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorRows"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorScalar"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorSquareCheb"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorSquareOperator"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorSquareRows"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorSquareScalar"
+
+[[lean_lib]]
+name = "HilbertLogCommutatorSums"
+
+[[lean_lib]]
+name = "HilbertLogPhaseDensity"
+
+[[lean_lib]]
+name = "HilbertLogRowSum"
+
+[[lean_lib]]
+name = "HilbertLogTailSum"
+
+[[lean_lib]]
+name = "HilbertMatrixElements"
+
+[[lean_lib]]
+name = "HilbertMatrixJet"
+
+[[lean_lib]]
+name = "HilbertMellinIntegrableGeometric"
+
+[[lean_lib]]
+name = "HilbertMellinNormalizedReal"
+
+[[lean_lib]]
+name = "HilbertMellinRegularizedDerivative"
+
+[[lean_lib]]
+name = "HilbertMellinScaleReal"
+
+[[lean_lib]]
+name = "HilbertMidpointGeometry"
+
+[[lean_lib]]
+name = "HilbertMidpointLocalError"
+
+[[lean_lib]]
+name = "HilbertMidpointLogCells"
+
+[[lean_lib]]
+name = "HilbertMidpointPairing"
+
+[[lean_lib]]
+name = "HilbertMidpointSum"
+
+[[lean_lib]]
+name = "HilbertMixedDefect"
+
+[[lean_lib]]
+name = "HilbertMixedEuler"
+
+[[lean_lib]]
+name = "HilbertMixedResidual"
+
+[[lean_lib]]
+name = "HilbertNearZeroBound"
+
+[[lean_lib]]
+name = "HilbertNearZeroCorollary"
+
+[[lean_lib]]
+name = "HilbertNearZeroCount"
+
+[[lean_lib]]
+name = "HilbertNearZeroGeometry"
+
+[[lean_lib]]
+name = "HilbertNegativeEigen"
+
+[[lean_lib]]
+name = "HilbertNegativeExp"
+
+[[lean_lib]]
+name = "HilbertNormalizedSeries"
+
+[[lean_lib]]
+name = "HilbertOddKernel"
+
+[[lean_lib]]
+name = "HilbertOddPairIntegrable"
+
+[[lean_lib]]
+name = "HilbertOffDiagonalExact"
+
+[[lean_lib]]
+name = "HilbertOffDiagonalMoment"
+
+[[lean_lib]]
+name = "HilbertOmittedTailOps"
+
+[[lean_lib]]
+name = "HilbertOmittedUnclipped"
+
+[[lean_lib]]
+name = "HilbertOperatorRow"
+
+[[lean_lib]]
+name = "HilbertOscillatingWaves"
+
+[[lean_lib]]
+name = "HilbertOscillatoryPairing"
+
+[[lean_lib]]
+name = "HilbertPairAmplitude"
+
+[[lean_lib]]
+name = "HilbertPairSquares"
+
+[[lean_lib]]
+name = "HilbertPfaff"
+
+[[lean_lib]]
+name = "HilbertPivotColumn"
+
+[[lean_lib]]
+name = "HilbertPivotDerivativeEquation"
+
+[[lean_lib]]
+name = "HilbertPivotDerivativePair"
+
+[[lean_lib]]
+name = "HilbertPivotDiagonal"
+
+[[lean_lib]]
+name = "HilbertPivotGeometry"
+
+[[lean_lib]]
+name = "HilbertPivotInput"
+
+[[lean_lib]]
+name = "HilbertPivotLogBounds"
+
+[[lean_lib]]
+name = "HilbertPivotLogStep"
+
+[[lean_lib]]
+name = "HilbertPivotPairing"
+
+[[lean_lib]]
+name = "HilbertPivotPairingError"
+
+[[lean_lib]]
+name = "HilbertPivotR"
+
+[[lean_lib]]
+name = "HilbertPivotRatio"
+
+[[lean_lib]]
+name = "HilbertPivotSampleNorm"
+
+[[lean_lib]]
+name = "HilbertPivotSecondOrder"
+
+[[lean_lib]]
+name = "HilbertPivotTaylor"
+
+[[lean_lib]]
+name = "HilbertPivotTelescope"
+
+[[lean_lib]]
+name = "HilbertPochhammer"
+
+[[lean_lib]]
+name = "HilbertPointwiseResidual"
+
+[[lean_lib]]
+name = "HilbertPointwiseSeries"
+
+[[lean_lib]]
+name = "HilbertPollaczekBoundary"
+
+[[lean_lib]]
+name = "HilbertPollaczekComplex"
+
+[[lean_lib]]
+name = "HilbertPolyExpIntegrable"
+
+[[lean_lib]]
+name = "HilbertPositiveExpFourier"
+
+[[lean_lib]]
+name = "HilbertPositiveLogRate"
+
+[[lean_lib]]
+name = "HilbertPositivePivot"
+
+[[lean_lib]]
+name = "HilbertPositivePowers"
+
+[[lean_lib]]
+name = "HilbertPositiveRate"
+
+[[lean_lib]]
+name = "HilbertProbabilityAsymptotic"
+
+[[lean_lib]]
+name = "HilbertProbabilityParity"
+
+[[lean_lib]]
+name = "HilbertQGeneratingGlobal"
+
+[[lean_lib]]
+name = "HilbertQGlobalBounds"
+
+[[lean_lib]]
+name = "HilbertQuadratureProduct"
+
+[[lean_lib]]
+name = "HilbertRationalFourier"
+
+[[lean_lib]]
+name = "HilbertRawAmplitude"
+
+[[lean_lib]]
+name = "HilbertRawMain"
+
+[[lean_lib]]
+name = "HilbertRealFourierConv"
+
+[[lean_lib]]
+name = "HilbertRealResidual"
+
+[[lean_lib]]
+name = "HilbertReciprocalCoercivity"
+
+[[lean_lib]]
+name = "HilbertReciprocalConvolution"
+
+[[lean_lib]]
+name = "HilbertReciprocalSinc"
+
+[[lean_lib]]
+name = "HilbertRecurrenceSpan"
+
+[[lean_lib]]
+name = "HilbertReflectedDecay"
+
+[[lean_lib]]
+name = "HilbertReflectedFourier"
+
+[[lean_lib]]
+name = "HilbertReflectedGammaBound"
+
+[[lean_lib]]
+name = "HilbertReflectedGammaRegular"
+
+[[lean_lib]]
+name = "HilbertReflectedPole"
+
+[[lean_lib]]
+name = "HilbertReflectedSubtract"
+
+[[lean_lib]]
+name = "HilbertReflectedTailPhase"
+
+[[lean_lib]]
+name = "HilbertRegularBetaBound"
+
+[[lean_lib]]
+name = "HilbertRegularBetaDCT"
+
+[[lean_lib]]
+name = "HilbertRegularBetaEuler"
+
+[[lean_lib]]
+name = "HilbertRegularBetaIdentity"
+
+[[lean_lib]]
+name = "HilbertResidual"
+
+[[lean_lib]]
+name = "HilbertResidualSmooth"
+
+[[lean_lib]]
+name = "HilbertResidualSpectral"
+
+[[lean_lib]]
+name = "HilbertRetainedEntryBound"
+
+[[lean_lib]]
+name = "HilbertRetainedOperatorEntry"
+
+[[lean_lib]]
+name = "HilbertRetainedTail"
+
+[[lean_lib]]
+name = "HilbertRetainedTailOps"
+
+[[lean_lib]]
+name = "HilbertSamplingBound"
+
+[[lean_lib]]
+name = "HilbertSamplingNorm"
+
+[[lean_lib]]
+name = "HilbertScalarCubeBound"
+
+[[lean_lib]]
+name = "HilbertScaledCutoff"
+
+[[lean_lib]]
+name = "HilbertScaledCutoff5"
+
+[[lean_lib]]
+name = "HilbertSchmidtAdjoint"
+
+[[lean_lib]]
+name = "HilbertSchmidtCommExp"
+
+[[lean_lib]]
+name = "HilbertSchmidtConvergence"
+
+[[lean_lib]]
+name = "HilbertSchmidtCore"
+
+[[lean_lib]]
+name = "HilbertSchmidtNorm"
+
+[[lean_lib]]
+name = "HilbertSchmidtNuclear"
+
+[[lean_lib]]
+name = "HilbertSchmidtSeries"
+
+[[lean_lib]]
+name = "HilbertSchmidtSums"
+
+[[lean_lib]]
+name = "HilbertSchurMatrix"
+
+[[lean_lib]]
+name = "HilbertSchurTest"
+
+[[lean_lib]]
+name = "HilbertSeriesFourier"
+
+[[lean_lib]]
+name = "HilbertShiftTaylor"
+
+[[lean_lib]]
+name = "HilbertShiftedCot"
+
+[[lean_lib]]
+name = "HilbertSignBeta"
+
+[[lean_lib]]
+name = "HilbertSignConsequences"
+
+[[lean_lib]]
+name = "HilbertSmoothConvolutionDerivative"
+
+[[lean_lib]]
+name = "HilbertSmoothEntry"
+
+[[lean_lib]]
+name = "HilbertSmoothNormBound"
+
+[[lean_lib]]
+name = "HilbertSmoothNormBound5"
+
+[[lean_lib]]
+name = "HilbertSolutionAsymptotic"
+
+[[lean_lib]]
+name = "HilbertSpectralAE"
+
+[[lean_lib]]
+name = "HilbertSpectralEvaluation"
+
+[[lean_lib]]
+name = "HilbertSpectralInput"
+
+[[lean_lib]]
+name = "HilbertSpectralInverse"
+
+[[lean_lib]]
+name = "HilbertSpectralInverseInput"
+
+[[lean_lib]]
+name = "HilbertSpectralOperator"
+
+[[lean_lib]]
+name = "HilbertSquareConjugation"
+
+[[lean_lib]]
+name = "HilbertSquareInverseAlgebra"
+
+[[lean_lib]]
+name = "HilbertSquareSampling"
+
+[[lean_lib]]
+name = "HilbertSquareSource"
+
+[[lean_lib]]
+name = "HilbertSquareUnclipped"
+
+[[lean_lib]]
+name = "HilbertStatement"
+
+[[lean_lib]]
+name = "HilbertStripContour"
+
+[[lean_lib]]
+name = "HilbertStripDerivatives"
+
+[[lean_lib]]
+name = "HilbertSubtractedDecay"
+
+[[lean_lib]]
+name = "HilbertSubtractedStrip"
+
+[[lean_lib]]
+name = "HilbertTailColumns"
+
+[[lean_lib]]
+name = "HilbertTailCompression"
+
+[[lean_lib]]
+name = "HilbertTailCoordinates"
+
+[[lean_lib]]
+name = "HilbertTailFinal"
+
+[[lean_lib]]
+name = "HilbertTailInverseWeight"
+
+[[lean_lib]]
+name = "HilbertTailPivot"
+
+[[lean_lib]]
+name = "HilbertTailProducts"
+
+[[lean_lib]]
+name = "HilbertTailSchurEstimate"
+
+[[lean_lib]]
+name = "HilbertTailSquareSchur"
+
+[[lean_lib]]
+name = "HilbertTaylorQuadratic"
+
+[[lean_lib]]
+name = "HilbertTheorem11"
+
+[[lean_lib]]
+name = "HilbertTheorem11Finish"
+
+[[lean_lib]]
+name = "HilbertTransfer"
+
+[[lean_lib]]
+name = "HilbertTransferDefectBound"
+
+[[lean_lib]]
+name = "HilbertTransferMatrix"
+
+[[lean_lib]]
+name = "HilbertTransferSummability"
+
+[[lean_lib]]
+name = "HilbertUncenteredCorrection"
+
+[[lean_lib]]
+name = "HilbertUnclippedWeight"
+
+[[lean_lib]]
+name = "HilbertUnknownDarboux"
+
+[[lean_lib]]
+name = "HilbertWContourMoments"
+
+[[lean_lib]]
+name = "HilbertWFlat"
+
+[[lean_lib]]
+name = "HilbertWFourierSmooth"
+
+[[lean_lib]]
+name = "HilbertWOmittedBound"
+
+[[lean_lib]]
+name = "HilbertWOmittedScale"
+
+[[lean_lib]]
+name = "HilbertWReal"
+
+[[lean_lib]]
+name = "HilbertWTailCombined"
+
+[[lean_lib]]
+name = "HilbertWaveBasisIdentity"
+
+[[lean_lib]]
+name = "HilbertWaveDensity"
+
+[[lean_lib]]
+name = "HilbertWaveEntryIntegral"
+
+[[lean_lib]]
+name = "HilbertWaveEntryPointwise"
+
+[[lean_lib]]
+name = "HilbertWaveErrorProduct"
+
+[[lean_lib]]
+name = "HilbertWaveFrequency"
+
+[[lean_lib]]
+name = "HilbertWaveKernelAlgebra"
+
+[[lean_lib]]
+name = "HilbertWaveLemma"
+
+[[lean_lib]]
+name = "HilbertWaveLocalSmooth"
+
+[[lean_lib]]
+name = "HilbertWaveMatch"
+
+[[lean_lib]]
+name = "HilbertWaveMixed"
+
+[[lean_lib]]
+name = "HilbertWaveSmooth"
+
+[[lean_lib]]
+name = "HilbertWaveSumError"
+
+[[lean_lib]]
+name = "HilbertWaveSymmetry"
+
+[[lean_lib]]
+name = "HilbertWaveTermComparison"
+
+[[lean_lib]]
+name = "HilbertWeightConjugation"
+
+[[lean_lib]]
+name = "HilbertWeightedCutoff"
+
+[[lean_lib]]
+name = "HilbertWeightedCutoff5"
+
+[[lean_lib]]
+name = "HilbertWeightedEvaluationSeries"
+
+[[lean_lib]]
+name = "HilbertWeightedKernelPoint"
+
+[[lean_lib]]
+name = "HilbertWeightedMellinSeries"
+
+[[lean_lib]]
+name = "HilbertWeightedQuadrature"
+
+[[lean_lib]]
+name = "HilbertWeightedToPlain"
+
+[[lean_lib]]
+name = "HilbertWienerHopfInverse"
+
+[[lean_lib]]
+name = "HilbertWilsonMass"
+
+[[lean_lib]]
+name = "HilbertYoungBound"
+
+[[lean_lib]]
+name = "HilbertZetaPoleCleared"
+
+[[lean_lib]]
+name = "InfiniteGreenCore"
+
+[[lean_lib]]
+name = "InfiniteGreenSpectral"
+
+[[lean_lib]]
+name = "LocalBinomialColumns"
+
+[[lean_lib]]
+name = "LocalBinomialGenerating"
+
+[[lean_lib]]
+name = "LocalBinomialTransform"
+
+[[lean_lib]]
+name = "LogEmbeddingAdjoint"
+
+[[lean_lib]]
+name = "LogEmbeddingAverage"
+
+[[lean_lib]]
+name = "LogEmbeddingChebFull"
+
+[[lean_lib]]
+name = "LogEmbeddingChebHS"
+
+[[lean_lib]]
+name = "LogEmbeddingCommutator"
+
+[[lean_lib]]
+name = "LogEmbeddingCompressionInverse"
+
+[[lean_lib]]
+name = "LogEmbeddingCompressionProj"
+
+[[lean_lib]]
+name = "LogEmbeddingConv"
+
+[[lean_lib]]
+name = "LogEmbeddingConvAll"
+
+[[lean_lib]]
+name = "LogEmbeddingCorrectionTrace"
+
+[[lean_lib]]
+name = "LogEmbeddingDominated"
+
+[[lean_lib]]
+name = "LogEmbeddingExpCorrection"
+
+[[lean_lib]]
+name = "LogEmbeddingExpStrong"
+
+[[lean_lib]]
+name = "LogEmbeddingFiniteBridge"
+
+[[lean_lib]]
+name = "LogEmbeddingFiniteDerivative"
+
+[[lean_lib]]
+name = "LogEmbeddingFourierPair"
+
+[[lean_lib]]
+name = "LogEmbeddingFourierPoly"
+
+[[lean_lib]]
+name = "LogEmbeddingFunctional"
+
+[[lean_lib]]
+name = "LogEmbeddingHS"
+
+[[lean_lib]]
+name = "LogEmbeddingHalfline"
+
+[[lean_lib]]
+name = "LogEmbeddingHilbert"
+
+[[lean_lib]]
+name = "LogEmbeddingIndices"
+
+[[lean_lib]]
+name = "LogEmbeddingLimit"
+
+[[lean_lib]]
+name = "LogEmbeddingLimitConjugation"
+
+[[lean_lib]]
+name = "LogEmbeddingNonlinearLimit"
+
+[[lean_lib]]
+name = "LogEmbeddingOffDiagonal"
+
+[[lean_lib]]
+name = "LogEmbeddingOperator"
+
+[[lean_lib]]
+name = "LogEmbeddingPointwise"
+
+[[lean_lib]]
+name = "LogEmbeddingPowerInverse"
+
+[[lean_lib]]
+name = "LogEmbeddingProjection"
+
+[[lean_lib]]
+name = "LogEmbeddingScalar"
+
+[[lean_lib]]
+name = "LogEmbeddingSmoothHS"
+
+[[lean_lib]]
+name = "LogEmbeddingStrong"
+
+[[lean_lib]]
+name = "LogEmbeddingUniformExp"
+
+[[lean_lib]]
+name = "LogEmbeddingVAll"
+
+[[lean_lib]]
+name = "LogEmbeddingVBound"
+
+[[lean_lib]]
+name = "LogEmbeddingVIdentify"
+
+[[lean_lib]]
+name = "LogEmbeddingVPair"
+
+[[lean_lib]]
+name = "LogFourierKernel"
+
+[[lean_lib]]
+name = "MassEvaluation"
+
+[[lean_lib]]
+name = "NuclearCalculus"
+
+[[lean_lib]]
+name = "NuclearCommutatorPower"
+
+[[lean_lib]]
+name = "NuclearExpCommutator"
+
+[[lean_lib]]
+name = "NuclearPowers"
+
+[[lean_lib]]
+name = "NuclearStrong"
+
+[[lean_lib]]
+name = "NuclearTrace"
+
+[[lean_lib]]
+name = "NuclearTraceFinite"
+
+[[lean_lib]]
+name = "NuclearTraceGeneral"
+
+[[lean_lib]]
+name = "OneSidedAlgebra"
+
+[[lean_lib]]
+name = "OneSidedConvolution"
+
+[[lean_lib]]
+name = "OneSidedExpFactor"
+
+[[lean_lib]]
+name = "OneSidedExpSummability"
+
+[[lean_lib]]
+name = "OneSidedOperators"
+
+[[lean_lib]]
+name = "OneSidedPowerMoments"
+
+[[lean_lib]]
+name = "OneSidedWeightedKernel"
+
+[[lean_lib]]
+name = "OperatorExpGeneric"
+
+[[lean_lib]]
+name = "PaperEndpoints"
+
+[[lean_lib]]
+name = "PositiveDeterminantAsymptotic"
+
+[[lean_lib]]
+name = "PositiveGramPosDef"
+
+[[lean_lib]]
+name = "PositiveHilbertFactor"
+
+[[lean_lib]]
+name = "PowerSeriesUniqueness"
+
+[[lean_lib]]
+name = "ProjectedGramFactor"
+
+[[lean_lib]]
+name = "ProjectedHilbertFactor"
+
+[[lean_lib]]
+name = "ProjectedTailCompression"
+
+[[lean_lib]]
+name = "ProjectedTailEquation"
+
+[[lean_lib]]
+name = "ReferenceAbelAsymptotic"
+
+[[lean_lib]]
+name = "ReferenceAbelConstant"
+
+[[lean_lib]]
+name = "ReferenceAbelEstimates"
+
+[[lean_lib]]
+name = "ReferenceAbelIntegral"
+
+[[lean_lib]]
+name = "ReferenceAbelLimit"
+
+[[lean_lib]]
+name = "ReferenceAbelNormalized"
+
+[[lean_lib]]
+name = "ReferenceCoefficientDecay"
+
+[[lean_lib]]
+name = "ReferenceCoefficientRecurrence"
+
+[[lean_lib]]
+name = "ReferenceComplexJoint"
+
+[[lean_lib]]
+name = "ReferenceDiagonal"
+
+[[lean_lib]]
+name = "ReferenceDiagonalKernel"
+
+[[lean_lib]]
+name = "ReferenceEvenKernel"
+
+[[lean_lib]]
+name = "ReferenceFlatTail"
+
+[[lean_lib]]
+name = "ReferenceFourierMoments"
+
+[[lean_lib]]
+name = "ReferenceFullMomentBound"
+
+[[lean_lib]]
+name = "ReferenceGFIdentity"
+
+[[lean_lib]]
+name = "ReferenceGenerating"
+
+[[lean_lib]]
+name = "ReferenceGlobalSeries"
+
+[[lean_lib]]
+name = "ReferenceJointKernel"
+
+[[lean_lib]]
+name = "ReferenceJointSeries"
+
+[[lean_lib]]
+name = "ReferenceLinearTrace"
+
+[[lean_lib]]
+name = "ReferenceMajorant"
+
+[[lean_lib]]
+name = "ReferenceMomentBound"
+
+[[lean_lib]]
+name = "ReferenceMomentRecurrence"
+
+[[lean_lib]]
+name = "ReferenceNegativeKernel"
+
+[[lean_lib]]
+name = "ReferencePollaczek"
+
+[[lean_lib]]
+name = "ReferenceSeries"
+
+[[lean_lib]]
+name = "ReferenceSymbolAnalytic"
+
+[[lean_lib]]
+name = "ReferenceSymbolDecay"
+
+[[lean_lib]]
+name = "ReferenceSymbolSmooth"
+
+[[lean_lib]]
+name = "ReferenceTiltedFourier"
+
+[[lean_lib]]
+name = "ReferenceUnsmoothing"
+
+[[lean_lib]]
+name = "ScalarFourierConvolution"
+
+[[lean_lib]]
+name = "ScalarFourierPairing"
+
+[[lean_lib]]
+name = "SignedAbelCutoff"
+
+[[lean_lib]]
+name = "SignedAbelTauberian"
+
+[[lean_lib]]
+name = "SignedAbelTests"
+
+[[lean_lib]]
+name = "SignedAbelWeights"
+
+[[lean_lib]]
+name = "SignedMomentUniqueness"
+
+[[lean_lib]]
+name = "SquareMajorizedMatrix"
+
+[[lean_lib]]
+name = "TanhTransform"
+
+[[lean_lib]]
+name = "TraceGammaIntegral"
+
+[[lean_lib]]
+name = "TraceShiftScalar"
+
+[[lean_lib]]
+name = "TriangularConjugation"
+
+[[lean_lib]]
+name = "TriangularFactorization"
+
+[[lean_lib]]
+name = "UniformAudit"
+
+[[lean_lib]]
+name = "Verified16"
+
+[[lean_lib]]
+name = "Verified18"
+
+[[lean_lib]]
+name = "WeightedConvolution"
+
+[[lean_lib]]
+name = "WeightedDelannoy"

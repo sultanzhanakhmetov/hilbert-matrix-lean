@@ -1,0 +1,51 @@
+import UniformAudit
+import Hilbert18OrdinaryPhase
+import Hilbert18BarnesWeierstrass
+import Hilbert18EigenQuantization
+import Hilbert18PhaseGridNat
+import Hilbert18GammaBranch
+import Hilbert18ArticleBarnes
+import Hilbert18FullUniform
+import HilbertClosedConstantC0
+import Hilbert18BarnesGDefinition
+import Hilbert18BarnesEndpoint
+import Hilbert18CriticalData
+import Hilbert18TransitionEffective
+import Hilbert18TransitionFirstOrder
+import Hilbert18FixedRootLimit
+import Hilbert18InverseFreq
+import Hilbert18EigenExpansion
+import Hilbert18RankBracket
+import Hilbert18RankGrowth
+import Hilbert18ActualExceptions
+import Hilbert18RelativeRankFinal
+
+#print axioms Hilbert18EigenQuantization.actual_eigen_quantization
+#print axioms Hilbert18PhaseGridNat.phase_grid_eventual
+#print axioms Hilbert18ArticleBarnes.Cdirect_meromorphic
+#print axioms Hilbert18BarnesGDefinition.G_shift
+#print axioms Hilbert18ArticleBarnes.uniform_barnes_positive
+#print axioms Hilbert18FullUniform.uniform_barnes_all
+#print axioms HilbertClosedConstantC0.C0_closed
+#print axioms Hilbert18BelowComplexCoefficient.Cint_identity
+#print axioms Hilbert18AllBetaBelow.minus_centered
+#print axioms Hilbert18BarnesBelow.below_closed
+#print axioms Hilbert18BarnesCriticalMatch.Barnes_phase
+#print axioms Hilbert18ArticleBarnes.pole_expansion
+#print axioms Hilbert18ArticleBarnes.half_expansion
+#print axioms Hilbert18BarnesEndpoint.pole_joint_limit
+#print axioms Hilbert18BarnesEndpoint.half_joint_limit
+#print axioms Hilbert18CriticalData.critical_relative
+#print axioms Hilbert18TransitionEffective.effective_bound
+#print axioms Hilbert18TransitionFirstOrder.first_order
+#print axioms Hilbert18FixedRootLimit.fixed_root_limit
+#print axioms Hilbert18InverseFreq.freq_expansion
+#print axioms Hilbert18EigenExpansion.eigen_expansion
+#print axioms Hilbert18RankBracket.rank_bracket
+#print axioms Hilbert18RankGrowth.rank_growth
+#print axioms Hilbert18RankGrowth.failure_near
+#print axioms Hilbert18ActualExceptions.actual_exception_log_bound
+#print axioms Hilbert18RelativeRankFinal.relative_rank_exact
+#print axioms Hilbert18GammaBranch.log_im_eq
+#print axioms Hilbert18GammaBranch.log_exponential
+#print axioms UniformAudit.uniform_quantization

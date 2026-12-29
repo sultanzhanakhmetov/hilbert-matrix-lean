@@ -1,0 +1,75 @@
+import HilbertCriticalLemma51
+import HilbertSpectralInverseInput
+open Filter Set Complex MeasureTheory
+open scoped Topology ENNReal ComplexConjugate InnerProductSpace
+namespace HilbertCriticalSpectralInput
+open HilbertSpectralInput HilbertLemma51Threshold HilbertActualInverseWeight HilbertActualQuadrature HilbertActualTailOperator HilbertTailFinal HilbertLogCellPartition HilbertOperatorRow HilbertUnclippedWeight HilbertBoundedDiagonal HilbertReciprocalCoercivity LogEmbeddingHilbert HilbertCriticalInverseWeight HilbertCriticalLemma51
+set_option maxHeartbeats 1500000
+theorem spectral_inverse_input_crit (α : ℝ)  (hα:1/2≤α) :
+    ∃ (uH:H) (q q1 q2:ℝ→ℝ) (δ D C:ℝ),0<δ ∧ 0<D ∧ 0<C ∧
+      ⇑uH=ᵐ[volume]HilbertHalflineInput.ext spectralU ∧
+      HilbertHalflineInput.ext q=ᵐ[volume]⇑(Ring.inverse (Khalf 0 α hα) uH) ∧
+      (∀ t≥0,KuPoint 0 q t=spectralU t) ∧
+      (∀ t≥0,HasDerivWithinAt q (q1 t) (Ici 0) t) ∧
+      (∀ t≥0,HasDerivWithinAt q1 (q2 t) (Ici 0) t) ∧
+      (∀ t≥0,|q t|≤D*Real.exp (-δ*t) ∧ |q1 t|≤D*Real.exp (-δ*t) ∧ |q2 t|≤D*Real.exp (-δ*t)) ∧
+      ∀ᶠ n:ℕ in atTop,1≤anchor α n →
+        ∃ e:Seq,(∀ j,e j=(1+t (anchor α n) j)*(Ring.inverse (Ktail 0 α hα n) (source α hα n) j-sample (anchor α n) q j)) ∧
+          ‖e‖≤C/(anchor α n)^2 := by
+  let u1:=fun t:ℝ=> (-1/2:ℝ)*spectralU t
+  let u2:=fun t:ℝ=> (1/4:ℝ)*spectralU t
+  have U (t:ℝ) (ht:0≤t):|spectralU t|≤1*Real.exp (-(1/2:ℝ)*t) ∧ |u1 t|≤1*Real.exp (-(1/2:ℝ)*t) ∧ |u2 t|≤1*Real.exp (-(1/2:ℝ)*t) := by
+    have E : spectralU t=Real.exp (-(1/2:ℝ)*t) := by unfold spectralU;congr 1;ring
+    have hpos:0<spectralU t:=Real.exp_pos _
+    rw [← E,one_mul,abs_of_pos hpos]
+    refine ⟨le_rfl,?_,?_⟩
+    · change |(-1/2:ℝ)*spectralU t|≤spectralU t
+      rw [abs_mul,abs_of_pos hpos]
+      norm_num
+      linarith
+    · change |(1/4:ℝ)*spectralU t|≤spectralU t
+      rw [abs_mul,abs_of_pos hpos]
+      norm_num
+      linarith
+  have D (t:ℝ):HasDerivAt spectralU (u1 t) t:=by
+    unfold spectralU u1
+    convert ((Real.hasDerivAt_exp (-t/2)).comp t (((hasDerivAt_id t).neg).div_const 2)) using 1 <;> unfold spectralU <;> ring
+  have D1 (t:ℝ):HasDerivAt u1 (u2 t) t:=by
+    convert (D t).const_mul (-1/2:ℝ) using 1
+    unfold u1 u2
+    ring
+  obtain ⟨δ,Dq,C0,n0,hδ,_,hDq,hC0,H⟩:=inverse_lemma_threshold_crit α (1/2) 1 hα (by norm_num) (by norm_num)
+  obtain ⟨uH,q,q1,q2,HE,HQ,Hpt,Hq,Hq1,Hqb,Hsample⟩:=H spectralU u1 u2 U (fun t _=>(D t).hasDerivWithinAt) (fun t _=>(D1 t).hasDerivWithinAt)
+  obtain ⟨C1,hC1,HS⟩:=weighted_source α hα
+  obtain ⟨M,hM,HI⟩:=actual_weighted_inverse_crit α hα
+  refine ⟨uH,q,q1,q2,δ,Dq,M*C1+C0,hδ,hDq,by positivity,HE,HQ,Hpt,Hq,Hq1,Hqb,?_⟩
+  filter_upwards [HS,eventually_ge_atTop n0] with n Hn hn hN
+  let N:=anchor α n
+  let T:=Ring.inverse (Ktail 0 α hα n)
+  let w:=fun j:ℕ=>1+t N j
+  have hw (j:ℕ):1≤w j:=by dsimp [w];linarith [node_nonneg N (by linarith) j]
+  obtain ⟨x,y,f,hx,hy,hf,hfn⟩:=Hsample n hn
+  obtain ⟨e,he,hen⟩:=Hn hN
+  obtain ⟨_,B,hB,HB⟩:=HI n hN
+  have Hinv : inverseWeight w hw e=source α hα n-y := by
+    apply lp.ext
+    funext j
+    unfold inverseWeight
+    rw [diagOp_apply,he,← hy,lp.coeFn_sub,Pi.sub_apply]
+    have hp:0<w j:=by linarith [hw j]
+    change (w j)⁻¹*(w j*(source α hα n j-y j))=_
+    field_simp [hp.ne']
+  let z:=B e+f
+  refine ⟨z,?_,?_⟩
+  · intro j
+    unfold z
+    rw [lp.coeFn_add,Pi.add_apply,HB,Hinv,map_sub,lp.coeFn_sub,Pi.sub_apply,hf,← hx]
+    change w j*(T (source α hα n) j-T y j)+w j*(T y j-x j)=_
+    ring
+  · calc
+      _ ≤ ‖B e‖+‖f‖:=norm_add_le _ _
+      _ ≤ M*(C1/N^2)+C0/N^2:=add_le_add ((ContinuousLinearMap.le_opNorm _ _).trans (mul_le_mul hB hen (norm_nonneg _) hM.le)) hfn
+      _ = _:=by ring
+
+#print axioms spectral_inverse_input_crit
+end HilbertCriticalSpectralInput

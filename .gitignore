@@ -1,0 +1,6 @@
+.lake/
+fresh-audit/
+*.olean
+*.ilean
+__pycache__/
+verification.txt

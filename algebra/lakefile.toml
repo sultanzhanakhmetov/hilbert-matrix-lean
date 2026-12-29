@@ -1,0 +1,11 @@
+name = "ProofsHilbertAlgebraicNonzeroNew"
+version = "2.0.0"
+defaultTargets = ["HilbertAlgebraicNonzeroNew"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "5c8ad56960976888c5b34594e3854b60b45f7f8c"
+
+[[lean_lib]]
+name = "HilbertAlgebraicNonzeroNew"
