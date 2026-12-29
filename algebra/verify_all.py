@@ -51,6 +51,9 @@ if args.mathlib:
 else:
     sp.run(['lake','update'],check=True)
     sp.run(['lake','exe','cache','get'],check=True)
+    # This mathlib revision lacks cached Lindemann objects. Build the
+    # imported module and its transitive dependencies from pinned sources.
+    sp.run(['lake','build','Mathlib.NumberTheory.Transcendental.Lindemann.Basic'],check=True)
     libs=sp.check_output(['lake','env','printenv','LEAN_PATH'],text=True).strip()
     lean=sp.check_output(['lake','env','which','lean'],text=True).strip()
 env['LEAN_PATH']=str(out)+os.pathsep+libs
@@ -63,8 +66,11 @@ def run(m):
     p=files[m]
     log=out/(m+'.log')
     with log.open('w') as f:
-        sp.run([lean,'-j1','-o',out/(m+'.olean'),p.name],env=env,stdout=f,stderr=sp.STDOUT,check=True)
+        rc=sp.run([lean,'-j1','-o',out/(m+'.olean'),p.name],env=env,stdout=f,stderr=sp.STDOUT,check=False)
     s=log.read_text()
+    if rc.returncode:
+        print(s, file=sys.stderr, flush=True)
+        rc.check_returncode()
     a=re.findall(r"depends on axioms:\s*\[([^\]]*)\]",s)
     k=len(a)+s.count('does not depend on any axioms')
     assert not re.search(r"sorryAx|uses .sorry.|error:",s) and k==len(re.findall(r'#print\s+axioms\s+',p.read_text())),m
